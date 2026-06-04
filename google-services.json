@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "726470585696",
+    "project_id": "gpslugares",
+    "storage_bucket": "gpslugares.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:726470585696:android:88493b272644344c0f8205",
+        "android_client_info": {
+          "package_name": "com.example.gpslugares"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD1Vr85k1_opvTcSIKMWN-IUc6GOYqlqRA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
